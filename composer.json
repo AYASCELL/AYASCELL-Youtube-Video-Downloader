@@ -1,0 +1,17 @@
+{
+    "name": "youtube-downloader",
+    "description": "YouTube Video İndirici - İstediğiniz kalitede YouTube videoları indirin",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ytdl-org/youtube-dl": "^2023.7.6",
+        "norkunas/youtube-dl-php": "^2.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
