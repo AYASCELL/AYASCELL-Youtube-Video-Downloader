@@ -2,7 +2,7 @@
 
 AYASCELL Youtube Video İndiricisi, Youtube den en iyi şekilde videoları ındirmenizi amaçlar.
 
-## 🇬🇧 English
+## EN English
 
 **Modern YouTube video downloader with multiple quality options**
 
@@ -45,7 +45,7 @@ define('RETRIES', 20);              // 20 retries
 
 ---
 
-## 🇹🇷 Türkçe
+## TR Türkçe
 
 **Çoklu kalite seçenekleri ile modern YouTube video indirici**
 
