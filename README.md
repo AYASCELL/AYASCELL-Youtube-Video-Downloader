@@ -18,7 +18,7 @@ AYASCELL Youtube Video İndiricisi, Youtube den en iyi şekilde videoları ındi
 ### 🚀 Quick Start
 
 ```bash
-git clone https://github.com/ayascell/youtube-downloader.git
+git clone https://github.com/ayascell/AYASCELL-Youtube-Video-Downloader.git
 cd youtube-downloader
 ```
 
@@ -61,7 +61,7 @@ define('RETRIES', 20);              // 20 retries
 ### 🚀 Hızlı Başlangıç
 
 ```bash
-git clone https://github.com/ayascell/youtube-downloader.git
+git clone https://github.com/ayascell/AYASCELL-Youtube-Video-Downloader.git
 cd youtube-downloader
 ```
 
